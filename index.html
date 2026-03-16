@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./styles/main.css"> <!-- Fixed double slash -->
+  <title>Frontend Mentor | Typing Speed Test</title>
+</head>
+
+<body id="body">
+  <main>
+    <div class="container ">
+      <div class="start_button" id="start-contain">
+        <button class="start" id="button_start">start Typing</button>
+        Or click the text and start typing
+      </div>
+      <div class="main__container" id="main">
+
+        <div class="main_top">
+          <img class="first_image" src="./assets/images/logo-large.svg" alt="Typing Speed Test Logo">
+          <img src="./assets/images/icon-personal-best.svg" alt="Personal Best">
+        </div>
+
+        <div class="accuracy_lists">
+
+          <ul class="accuracy_left">
+            <li class="word_per">WPM <span id="wpm">40</span></li>
+            <li class="accurate">Accuracy <span id="accuracy">94%</span></li>
+            <li  class="time" >Time <span id="time">0.46</span></li>
+          </ul>
+
+          <div class="difficulty">
+              <legend>Difficulty:</legend>
+           
+              <select class="difficulty_lists">
+               
+                <option class="hard" value="hard">Hard</option>
+                <option class="easy" value="easy">Easy</option>
+                <option class="medium" value="medium">Medium</option>
+                 
+              </select>
+
+                </li> <!-- h3 wrapped in li -->
+            <div class="kents">
+              <legend>Timed</legend>
+            <select class="timerout" name="" id="">
+              <option value="">60s</option>
+              <option value="">30s</option>
+            </select>
+            </div>
+
+          </div>
+
+          <ul class="mode">
+            <li>
+              <h3>Mode</h3>
+          
+            <li>Passage <span id="passage">Passage</span></li>
+          </ul>
+
+        </div>
+
+        <div class="textareas" id="text-display">
+         
+          
+        </div>
+
+
+
+      </div>
+
+      <div class="button_center">
+        <button id="restart-btn">Restart <img src="./assets/images/icon-restart.svg" alt="Restart"></button>
+      </div>
+
+
+
+  </main>
+
+
+
+  <script src="./app.js"></script> <!-- Moved outside main, before </body> -->
+</body>
+
+</html>
